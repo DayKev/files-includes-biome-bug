@@ -3,7 +3,13 @@
 	"linter": {
 		"enabled": true,
 		"rules": {
-			"recommended": true
+			"recommended": false,
+			"correctness": {
+				"noUnusedVariables": "warn"
+			}
 		}
+	},
+	"files": {
+		"includes": ["**/*.ts", "!src/dir", "src/dir/*.ts"]
 	}
 }
